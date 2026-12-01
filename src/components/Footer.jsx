@@ -40,7 +40,6 @@ export default function Footer({ profile }) {
           <p className="meta">
             {profile.name} — {profile.location}
           </p>
-          <p className="meta">{profile.status}</p>
         </div>
       </div>
     </footer>

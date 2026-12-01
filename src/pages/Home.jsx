@@ -131,10 +131,6 @@ export default function Home() {
               <p className="eyebrow">What I reach for</p>
               <StackTags items={profile.stack} />
             </div>
-            <div className="about__group">
-              <p className="eyebrow">Ask me about</p>
-              <StackTags items={profile.askMeAbout} />
-            </div>
           </Reveal>
         </div>
       </section>

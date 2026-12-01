@@ -10,12 +10,10 @@
  * @property {string} name
  * @property {string} firstName
  * @property {string} lastName
- * @property {string} status        Short availability line for the nav badge.
  * @property {string} location
  * @property {string} graduating
  * @property {string[]} about       One paragraph per entry.
  * @property {string[]} stack       Things you'd actually be happy to be asked about.
- * @property {string[]} askMeAbout
  * @property {string} email
  * @property {string} resumeUrl
  * @property {Social[]} socials
@@ -26,7 +24,6 @@ const profile = {
   name: 'Jonah Escobar',
   firstName: 'Jonah',
   lastName: 'Escobar',
-  status: 'Open to summer 2027 SWE internships',
   location: 'Los Angeles, CA',
   graduating: 'B.S. Computer Science & Business Administration · USC · May 2028',
   about: [
@@ -43,11 +40,6 @@ const profile = {
     'FastAPI',
     'PostgreSQL',
     'Docker',
-  ],
-  askMeAbout: [
-    'zero-value bugs in Go',
-    'OCR evaluation (CER/WER)',
-    'RAG chunking trade-offs',
   ],
   email: 'jonahesc@usc.edu',
   resumeUrl: '/Jonah-Escobar.pdf',
