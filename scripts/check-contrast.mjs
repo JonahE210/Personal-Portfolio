@@ -86,6 +86,7 @@ const PAIRS = [
   ['line-strong', 'bg', 'meaningful border on the page', 3.0],
   ['line-strong', 'surface', 'meaningful border on a card', 3.0],
   ['accent', 'surface-2', 'status dot against a hovered card', 3.0],
+  ['nib', 'text', 'pen nib writing the favicon on the ink tile', 3.0],
 
   // The brain runs inverted, so its pairs are asserted against its own
   // surface rather than the page.
@@ -141,6 +142,8 @@ const ROLES = {
   'text-3': ['text'],
   accent: ['text', 'line', 'surface'],
   'accent-dim': ['surface'],
+  // Painted on a canvas, never set in CSS; recorded so the role is explicit.
+  nib: ['line'],
 
   // Brain tokens. The cluster hues are a dot fill, a hub label and an edge
   // stroke, so they legitimately hold all three roles.

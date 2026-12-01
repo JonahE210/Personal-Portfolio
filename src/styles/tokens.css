@@ -54,6 +54,12 @@
   --accent: #b4470f;      /* on bg                          4.97:1 */
   --accent-dim: #fbeadf;  /* tinted fill behind the accent         */
 
+  /* The accent lifted for the ink tile, used once: the nib that writes the
+     favicon in the browser tab (src/lib/faviconWrite.js). --accent itself
+     measures 2.11:1 on --text, which is why the static mark is paper on ink;
+     this is the same burnt orange carried up until it reads at 16px. */
+  --nib: #ee7d3a;         /* on --text                      6.11:1 */
+
   /* ---- The brain -------------------------------------------
      One region of the site runs inverted: a dark inset on the
      warm page, like a map read at night. Composed rather than

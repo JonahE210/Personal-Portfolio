@@ -7,6 +7,7 @@ import './styles/reset.css'
 import './styles/global.css'
 
 import App from './App.jsx'
+import { writeFavicon } from './lib/faviconWrite.js'
 import Home from './pages/Home.jsx'
 import Work from './pages/Work.jsx'
 import ProjectDetail from './pages/ProjectDetail.jsx'
@@ -39,3 +40,6 @@ createRoot(document.getElementById('root')).render(
     <RouterProvider router={router} />
   </StrictMode>
 )
+
+// Once per page load, outside React: the tab is not part of the tree.
+writeFavicon()

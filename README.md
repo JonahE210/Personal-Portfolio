@@ -44,6 +44,14 @@ hairline-against-stem contrast simply cannot render; and a chisel terminal is
 either a pen lift or a flat edge at the nib angle, never both — applying a cap
 width on top of a taper makes the outline spike.
 
+The same run also writes `src/lib/monogram-strokes.js`, the stroke outlines
+in pen order. `src/lib/faviconWrite.js` replays them once per page load: a
+burnt-orange nib (`--nib`) writes J, then the E's bowl, then its bar, in the
+browser tab over about 1.5s, then hands back to the static SVG. Because the
+replay uses the generator's own data, its last frame is the shipped mark. It
+is skipped under reduced motion and waits until the tab is loaded and visible.
+Safari ignores favicon changes and keeps the static mark.
+
 ## Deploys
 
 Pushing to `main` runs `.github/workflows/ci.yml`:
